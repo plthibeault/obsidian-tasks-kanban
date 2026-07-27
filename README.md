@@ -1,6 +1,6 @@
 # Obsidian Tasks Kanban
 
-A Kanban board view plugin for Obsidian that displays Tasks in a visual board layout.
+A fork of the Kanban board view plugin for Obsidian that displays Tasks in a visual board layout.
 
 > **How does this plugin compare to other Kanban ones?** See [Comparison](#comparison).
 
